@@ -1,0 +1,38 @@
+# Core LLM + LangChain ecosystem
+langchain>=0.2.0
+langchain-core>=0.2.0
+langchain-community>=0.2.0
+
+# Groq integration
+langchain-groq>=0.1.0
+groq>=0.5.0
+
+# Tools
+tavily-python>=0.3.0
+beautifulsoup4>=4.12.0
+requests>=2.31.0
+
+# Agent + LCEL support
+langgraph>=0.1.0   # optional but recommended for multi-agent orchestration
+
+# Environment & config
+python-dotenv>=1.0.0
+
+# Data handling
+pydantic>=2.0.0
+
+# Async support (important for agents)
+httpx>=0.27.0
+aiohttp>=3.9.0
+
+# UI
+streamlit>=1.35.0
+
+# Logging / debugging
+rich>=13.0.0
+
+# Optional (but useful for parsing & scraping)
+lxml>=5.0.0
+
+# Optional: JSON handling enhancements
+orjson>=3.9.0
